@@ -1,0 +1,9 @@
+# 系统与编辑器文件
+.DS_Store
+.claude/
+.vscode/
+.idea/
+
+# 部署工具生成的文件
+.firebase/
+node_modules/
